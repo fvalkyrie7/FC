@@ -12,7 +12,7 @@ export function AuthCard({ mode, next, error }: { mode: "login" | "signup"; next
       </div>
       <div className="mx-auto w-full max-w-sm">
         <p className="eyebrow">{signup ? "Create your account" : "Welcome back"}</p>
-        <h1 className="mt-3 font-serif text-5xl">{signup ? "Join Manila Rewoven" : "Sign in"}</h1>
+        <h1 className="mt-3 font-serif text-5xl">{signup ? "Join Fashion Collection" : "Sign in"}</h1>
         <p className="mt-4 text-sm text-muted">
           {signup
             ? "Use your Gmail or Google account. No password to remember. You'll get your order history, early access to drops and picks chosen from what you love."

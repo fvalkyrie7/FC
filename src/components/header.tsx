@@ -17,7 +17,7 @@ export async function Header() {
     <header className="sticky top-0 z-30 border-b border-sand/70 bg-cream/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-5">
         <Link href="/" className="font-serif text-xl tracking-[0.08em] uppercase sm:text-2xl">
-          Manila Rewoven
+          Fashion Collection
         </Link>
         <nav className="hidden gap-8 text-sm md:flex">
           {NAV.map((n) => (

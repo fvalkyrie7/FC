@@ -14,7 +14,7 @@ export default async function Home() {
       <section className="relative overflow-hidden bg-linen">
         <div className="mx-auto grid max-w-7xl items-center md:grid-cols-[5fr_7fr]">
           <div className="relative z-10 px-5 py-16 md:py-24">
-            <h1 className="font-serif text-6xl leading-[0.95] tracking-wide uppercase md:text-7xl">Manila<br />Rewoven</h1>
+            <h1 className="font-serif text-6xl leading-[0.95] tracking-wide uppercase md:text-7xl">Fashion<br />Collection</h1>
             <p className="mt-6 max-w-sm text-xl leading-snug">Conscious Style, Craftsmanship Reimagined.</p>
             <p className="mt-4 max-w-sm text-sm text-muted">
               Modern Filipiniana cut from heirloom calado, piña offcuts, Inabel remnants and vintage denim. Most pieces are one of one.

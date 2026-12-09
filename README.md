@@ -1,4 +1,4 @@
-# Manila Rewoven: online store
+# Fashion Collection: online store
 
 Upcycled Modern Filipiniana. Next.js 16 storefront on Supabase (Postgres, Auth with Google, row-level security), with per-market pricing.
 
@@ -35,7 +35,7 @@ Without Supabase keys the site runs in **preview mode** on a bundled copy of the
 4. **Project Settings → API keys**: copy the project URL and the publishable (or anon) key.
 
 ### 2. Google sign-in
-1. In [Google Cloud Console](https://console.cloud.google.com/) create (or pick) a project, open **Google Auth Platform** (APIs & Services → OAuth consent screen), and fill in the app name "Manila Rewoven", support email and logo. Audience: External.
+1. In [Google Cloud Console](https://console.cloud.google.com/) create (or pick) a project, open **Google Auth Platform** (APIs & Services → OAuth consent screen), and fill in the app name "Fashion Collection", support email and logo. Audience: External.
 2. Go to **Clients** (APIs & Services → Credentials) → **Create client** → **Web application**.
    - Authorized JavaScript origins: `http://localhost:3000` and your live site URL.
    - Authorized redirect URI: `https://maqxhuciqmtsxickpidx.supabase.co/auth/v1/callback`

@@ -10,7 +10,7 @@ const display = Cormorant_Garamond({ variable: "--font-display", subsets: ["lati
 const body = Inter({ variable: "--font-body", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Manila Rewoven | Conscious Style, Craftsmanship Reimagined", template: "%s | Manila Rewoven" },
+  title: { default: "Fashion Collection | Conscious Style, Craftsmanship Reimagined", template: "%s | Fashion Collection" },
   description:
     "Upcycled Modern Filipiniana: reworked heritage tailoring, resort wear and artisanal accessories in piña, abaca, Inabel and deadstock linen.",
 };
