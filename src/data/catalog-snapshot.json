@@ -1,0 +1,2533 @@
+{
+ "markets": [
+  {
+   "code": "PH",
+   "name": "Philippines",
+   "currency_code": "PHP",
+   "currency_symbol": "₱",
+   "locale": "en-PH",
+   "tax_inclusive": true,
+   "tax_rate": 0.12,
+   "price_rounding": 50.0,
+   "is_default": true,
+   "is_active": true,
+   "sort_order": 1
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "currency_code": "USD",
+   "currency_symbol": "$",
+   "locale": "en-US",
+   "tax_inclusive": false,
+   "tax_rate": 0.0,
+   "price_rounding": 5.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 2
+  },
+  {
+   "code": "CA",
+   "name": "Canada",
+   "currency_code": "CAD",
+   "currency_symbol": "CA$",
+   "locale": "en-CA",
+   "tax_inclusive": false,
+   "tax_rate": 0.0,
+   "price_rounding": 5.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 3
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "currency_code": "GBP",
+   "currency_symbol": "£",
+   "locale": "en-GB",
+   "tax_inclusive": true,
+   "tax_rate": 0.2,
+   "price_rounding": 5.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 4
+  },
+  {
+   "code": "EU",
+   "name": "European Union",
+   "currency_code": "EUR",
+   "currency_symbol": "€",
+   "locale": "en-IE",
+   "tax_inclusive": true,
+   "tax_rate": 0.21,
+   "price_rounding": 5.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 5
+  },
+  {
+   "code": "AU",
+   "name": "Australia & NZ",
+   "currency_code": "AUD",
+   "currency_symbol": "A$",
+   "locale": "en-AU",
+   "tax_inclusive": true,
+   "tax_rate": 0.1,
+   "price_rounding": 5.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 6
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "currency_code": "SGD",
+   "currency_symbol": "S$",
+   "locale": "en-SG",
+   "tax_inclusive": true,
+   "tax_rate": 0.09,
+   "price_rounding": 5.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 7
+  },
+  {
+   "code": "AE",
+   "name": "Middle East (GCC)",
+   "currency_code": "AED",
+   "currency_symbol": "AED",
+   "locale": "en-AE",
+   "tax_inclusive": true,
+   "tax_rate": 0.05,
+   "price_rounding": 10.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 8
+  },
+  {
+   "code": "JP",
+   "name": "Japan",
+   "currency_code": "JPY",
+   "currency_symbol": "¥",
+   "locale": "ja-JP",
+   "tax_inclusive": true,
+   "tax_rate": 0.1,
+   "price_rounding": 500.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 9
+  },
+  {
+   "code": "HK",
+   "name": "Hong Kong",
+   "currency_code": "HKD",
+   "currency_symbol": "HK$",
+   "locale": "en-HK",
+   "tax_inclusive": true,
+   "tax_rate": 0.0,
+   "price_rounding": 50.0,
+   "is_default": false,
+   "is_active": true,
+   "sort_order": 10
+  }
+ ],
+ "market_countries": [
+  {
+   "country_code": "PH",
+   "country_name": "Philippines",
+   "market_code": "PH"
+  },
+  {
+   "country_code": "US",
+   "country_name": "United States",
+   "market_code": "US"
+  },
+  {
+   "country_code": "CA",
+   "country_name": "Canada",
+   "market_code": "CA"
+  },
+  {
+   "country_code": "GB",
+   "country_name": "United Kingdom",
+   "market_code": "GB"
+  },
+  {
+   "country_code": "AU",
+   "country_name": "Australia",
+   "market_code": "AU"
+  },
+  {
+   "country_code": "NZ",
+   "country_name": "New Zealand",
+   "market_code": "AU"
+  },
+  {
+   "country_code": "SG",
+   "country_name": "Singapore",
+   "market_code": "SG"
+  },
+  {
+   "country_code": "AE",
+   "country_name": "United Arab Emirates",
+   "market_code": "AE"
+  },
+  {
+   "country_code": "SA",
+   "country_name": "Saudi Arabia",
+   "market_code": "AE"
+  },
+  {
+   "country_code": "QA",
+   "country_name": "Qatar",
+   "market_code": "AE"
+  },
+  {
+   "country_code": "KW",
+   "country_name": "Kuwait",
+   "market_code": "AE"
+  },
+  {
+   "country_code": "JP",
+   "country_name": "Japan",
+   "market_code": "JP"
+  },
+  {
+   "country_code": "HK",
+   "country_name": "Hong Kong",
+   "market_code": "HK"
+  },
+  {
+   "country_code": "IE",
+   "country_name": "Ireland",
+   "market_code": "EU"
+  },
+  {
+   "country_code": "FR",
+   "country_name": "France",
+   "market_code": "EU"
+  },
+  {
+   "country_code": "DE",
+   "country_name": "Germany",
+   "market_code": "EU"
+  },
+  {
+   "country_code": "IT",
+   "country_name": "Italy",
+   "market_code": "EU"
+  },
+  {
+   "country_code": "ES",
+   "country_name": "Spain",
+   "market_code": "EU"
+  },
+  {
+   "country_code": "NL",
+   "country_name": "Netherlands",
+   "market_code": "EU"
+  },
+  {
+   "country_code": "BE",
+   "country_name": "Belgium",
+   "market_code": "EU"
+  },
+  {
+   "country_code": "AT",
+   "country_name": "Austria",
+   "market_code": "EU"
+  },
+  {
+   "country_code": "PT",
+   "country_name": "Portugal",
+   "market_code": "EU"
+  }
+ ],
+ "shipping_rates": [
+  {
+   "id": "4822490c-6735-5c0e-b120-631cd3ef2072",
+   "market_code": "PH",
+   "name": "Metro Manila & Cebu courier",
+   "amount": 250.0,
+   "free_over": 7500.0,
+   "est_days_min": 1,
+   "est_days_max": 3,
+   "is_active": true,
+   "sort_order": 0
+  },
+  {
+   "id": "535e8708-5abd-5cb0-a5ce-b249daadde4b",
+   "market_code": "PH",
+   "name": "Provincial standard",
+   "amount": 350.0,
+   "free_over": 7500.0,
+   "est_days_min": 3,
+   "est_days_max": 7,
+   "is_active": true,
+   "sort_order": 1
+  },
+  {
+   "id": "4d5eaf24-a6ae-5a41-b324-85fa1b895293",
+   "market_code": "US",
+   "name": "International express (DHL)",
+   "amount": 45.0,
+   "free_over": 300.0,
+   "est_days_min": 4,
+   "est_days_max": 7,
+   "is_active": true,
+   "sort_order": 2
+  },
+  {
+   "id": "38bd5ad6-a6f0-56df-9f47-cf89a213fbf6",
+   "market_code": "CA",
+   "name": "International express (DHL)",
+   "amount": 55.0,
+   "free_over": 400.0,
+   "est_days_min": 4,
+   "est_days_max": 8,
+   "is_active": true,
+   "sort_order": 3
+  },
+  {
+   "id": "821c1bd3-1602-55da-bf6a-5c62f80dbcbc",
+   "market_code": "GB",
+   "name": "International express (DHL)",
+   "amount": 35.0,
+   "free_over": 250.0,
+   "est_days_min": 4,
+   "est_days_max": 7,
+   "is_active": true,
+   "sort_order": 4
+  },
+  {
+   "id": "006533aa-7859-5884-bf8a-4ff48d3a0f2d",
+   "market_code": "EU",
+   "name": "International express (DHL)",
+   "amount": 40.0,
+   "free_over": 300.0,
+   "est_days_min": 4,
+   "est_days_max": 8,
+   "is_active": true,
+   "sort_order": 5
+  },
+  {
+   "id": "7a37a5a5-7a9a-5838-a8ee-d9b8f788f79e",
+   "market_code": "AU",
+   "name": "International express (DHL)",
+   "amount": 50.0,
+   "free_over": 400.0,
+   "est_days_min": 3,
+   "est_days_max": 6,
+   "is_active": true,
+   "sort_order": 6
+  },
+  {
+   "id": "8b16bafb-99b6-5ba1-bb42-2cd9866d8757",
+   "market_code": "SG",
+   "name": "Regional express",
+   "amount": 20.0,
+   "free_over": 200.0,
+   "est_days_min": 2,
+   "est_days_max": 4,
+   "is_active": true,
+   "sort_order": 7
+  },
+  {
+   "id": "b7b4a4c4-dad9-5aaa-8ea2-ea2fca82c42d",
+   "market_code": "AE",
+   "name": "International express (DHL)",
+   "amount": 120.0,
+   "free_over": 900.0,
+   "est_days_min": 3,
+   "est_days_max": 6,
+   "is_active": true,
+   "sort_order": 8
+  },
+  {
+   "id": "d89fecbe-56e5-5133-91c5-2f32b8681c6c",
+   "market_code": "JP",
+   "name": "Regional express",
+   "amount": 3500.0,
+   "free_over": 30000.0,
+   "est_days_min": 2,
+   "est_days_max": 5,
+   "is_active": true,
+   "sort_order": 9
+  },
+  {
+   "id": "5eda6218-74c2-5805-bca7-8c8241077f1b",
+   "market_code": "HK",
+   "name": "Regional express",
+   "amount": 180.0,
+   "free_over": 1500.0,
+   "est_days_min": 2,
+   "est_days_max": 4,
+   "is_active": true,
+   "sort_order": 10
+  }
+ ],
+ "categories": [
+  {
+   "id": "7daabb14-dca5-5da8-897d-d9be9dbff4f6",
+   "slug": "tops",
+   "name": "Tops & Barong",
+   "parent_id": null,
+   "sort_order": 1
+  },
+  {
+   "id": "df66a60c-4804-5304-ae6e-a051dec2966b",
+   "slug": "outerwear",
+   "name": "Outerwear",
+   "parent_id": null,
+   "sort_order": 2
+  },
+  {
+   "id": "efc6ffe3-d62e-5d3f-ba65-a61f4ad9f6fc",
+   "slug": "bottoms",
+   "name": "Trousers & Skirts",
+   "parent_id": null,
+   "sort_order": 3
+  },
+  {
+   "id": "d15b605c-dd4d-5d25-9e44-acba0b457b5a",
+   "slug": "dresses",
+   "name": "Dresses",
+   "parent_id": null,
+   "sort_order": 4
+  },
+  {
+   "id": "ccbb88a1-9abe-5ed6-a54e-3df3ba62c933",
+   "slug": "bags",
+   "name": "Bags",
+   "parent_id": null,
+   "sort_order": 5
+  },
+  {
+   "id": "bbe5ad73-7726-585f-86a1-708538e5c396",
+   "slug": "accessories",
+   "name": "Accessories",
+   "parent_id": null,
+   "sort_order": 6
+  }
+ ],
+ "collections": [
+  {
+   "id": "de02b471-0164-5d45-a15d-03f04f5c37df",
+   "slug": "drop-01",
+   "name": "Drop 01: Rewoven Heritage",
+   "kind": "drop",
+   "tagline": "Pieces cut from what our grandmothers kept.",
+   "description": "Our first drop reworks heirloom calado linens, piña offcuts and vintage denim into resort pieces made for the tropics. Most are one of one.",
+   "hero_image": "/images/lineup.jpg",
+   "launch_at": "2026-11-15T00:00:00+00:00",
+   "is_active": true
+  },
+  {
+   "id": "a05d9a49-f399-5c9a-ae25-258e08e5a844",
+   "slug": "resort-edit",
+   "name": "The Resort Edit",
+   "kind": "edit",
+   "tagline": "Breathable, island-ready, made to travel.",
+   "description": "Lightweight natural fibres for long lunches, beach weddings and the flight home.",
+   "hero_image": "/images/hero.jpg",
+   "launch_at": null,
+   "is_active": true
+  }
+ ],
+ "materials": [
+  {
+   "id": "e38afd0b-0b04-5e82-82eb-ee7e3b0adfa9",
+   "slug": "abaca",
+   "name": "Abaca",
+   "origin": "Bicol",
+   "description": "Manila hemp, one of the strongest natural fibres, stripped and woven by hand.",
+   "is_upcycled": false
+  },
+  {
+   "id": "1bb3d909-f0df-5fa0-912f-dac51f1c6632",
+   "slug": "banig",
+   "name": "Banig",
+   "origin": "Basey, Samar",
+   "description": "Tikog grass mats woven by hand, re-cut as panels.",
+   "is_upcycled": false
+  },
+  {
+   "id": "62bb4ac7-0872-5fc2-9feb-d2ff8c05712e",
+   "slug": "calado",
+   "name": "Calado embroidered linen",
+   "origin": "Lumban, Laguna",
+   "description": "Heirloom table linens with hand-cut calado openwork, rescued from estate sales.",
+   "is_upcycled": true
+  },
+  {
+   "id": "95f043b1-8e5c-5703-af61-5820de8ad9e9",
+   "slug": "capiz",
+   "name": "Capiz shell",
+   "origin": "Roxas, Capiz",
+   "description": "Translucent windowpane-oyster shell, from shell-craft workshop seconds.",
+   "is_upcycled": true
+  },
+  {
+   "id": "8c0e72b1-86d3-5d4c-ae75-3a69b0a45c3a",
+   "slug": "deadstock-linen",
+   "name": "Deadstock linen",
+   "origin": "Manila garment district",
+   "description": "Surplus linen bolts from export factories that would otherwise be landfilled.",
+   "is_upcycled": true
+  },
+  {
+   "id": "ec6be4e9-c46e-506f-9f04-97a6ff396ef3",
+   "slug": "deadstock-cotton",
+   "name": "Deadstock striped cotton",
+   "origin": "Manila garment district",
+   "description": "Shirting cotton from cancelled export orders.",
+   "is_upcycled": true
+  },
+  {
+   "id": "4636016b-f25b-57cf-b1f3-82981bdd9a05",
+   "slug": "inabel",
+   "name": "Inabel",
+   "origin": "Paoay, Ilocos Norte",
+   "description": "Handwoven Ilocano cotton on pedal looms, bought as end-of-bolt remnants.",
+   "is_upcycled": true
+  },
+  {
+   "id": "814ee1d4-af24-587f-9a1c-36b70c2f01f8",
+   "slug": "pina-silk-organza",
+   "name": "Piña-silk organza",
+   "origin": "Kalibo, Aklan",
+   "description": "Sheer fabric hand-loomed from pineapple-leaf fibre blended with silk. We use offcuts from barong workshops.",
+   "is_upcycled": true
+  },
+  {
+   "id": "5870d4aa-3ccc-5552-acf4-d94575eed57a",
+   "slug": "reclaimed-leather",
+   "name": "Reclaimed leather",
+   "origin": "Marikina",
+   "description": "Leather offcuts from Marikina shoemakers.",
+   "is_upcycled": true
+  },
+  {
+   "id": "9dcd1fa3-c8c7-57f1-8e59-f9da32a09061",
+   "slug": "vintage-denim",
+   "name": "Vintage denim",
+   "origin": "Ukay-ukay markets",
+   "description": "Pre-loved jeans sourced from Philippine thrift markets, washed and taken apart by hand.",
+   "is_upcycled": true
+  }
+ ],
+ "artisans": [
+  {
+   "id": "a68ddb39-83b7-523c-8ddf-819b7e6ee67d",
+   "slug": "basey-banig",
+   "name": "Basey Banig Weavers",
+   "community": "Basey",
+   "region": "Samar",
+   "craft": "Banig weaving",
+   "bio": "Women's cooperative weaving tikog-grass banig, paid above fair-trade rates.",
+   "image": null
+  },
+  {
+   "id": "58903e08-87f0-5393-ae42-5bd31693c885",
+   "slug": "kalibo-pina",
+   "name": "Kalibo Piña Loomers",
+   "community": "Kalibo",
+   "region": "Aklan",
+   "craft": "Piña weaving",
+   "bio": "Piña weavers whose barong workshop offcuts become our panels and trims.",
+   "image": null
+  },
+  {
+   "id": "4562c0e3-afc2-5b42-a818-09a2a436a38d",
+   "slug": "lumban-calado-guild",
+   "name": "Lumban Calado Guild",
+   "community": "Lumban",
+   "region": "Laguna",
+   "craft": "Calado embroidery",
+   "bio": "A circle of embroiderers who restore and re-stitch the heirloom linens we rescue.",
+   "image": null
+  },
+  {
+   "id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+   "slug": "qc-atelier",
+   "name": "Manila Rewoven Atelier",
+   "community": "Quezon City",
+   "region": "Metro Manila",
+   "craft": "Patternmaking & reconstruction",
+   "bio": "Our studio team, who take garments apart and cut each piece by hand.",
+   "image": null
+  },
+  {
+   "id": "13cd2166-d8e4-5807-9d93-252cb7f1a583",
+   "slug": "paoay-weavers",
+   "name": "Paoay Inabel Weavers",
+   "community": "Paoay",
+   "region": "Ilocos Norte",
+   "craft": "Inabel weaving",
+   "bio": "Third-generation pedal-loom weavers who sell us end-of-bolt remnants and weave our custom stripes.",
+   "image": null
+  }
+ ],
+ "products": [
+  {
+   "id": "3ef12a41-f270-5217-998f-f4294c0cc3f1",
+   "slug": "reconstructed-denim-terno-bolero",
+   "name": "Reconstructed Denim Terno Bolero",
+   "subtitle": "Butterfly-sleeve bolero in vintage denim and piña-silk organza",
+   "description": "A cropped, structured bolero with the terno's signature butterfly sleeve, pieced from seven pairs of vintage jeans. Lined at the shoulders with piña-silk organza.",
+   "story": "Each bolero is cut from a different set of jeans, so the fades and patch layout are unique to this piece.",
+   "upcycled_from": "Seven pairs of vintage jeans and piña-silk organza offcuts",
+   "fit": "women",
+   "is_one_of_a_kind": true,
+   "hours_to_make": 26,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": true,
+   "created_at": "2026-12-09T09:27:24.855799+00:00",
+   "category_id": "df66a60c-4804-5304-ae6e-a051dec2966b",
+   "collection_id": "de02b471-0164-5d45-a15d-03f04f5c37df",
+   "artisan_id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+   "category": {
+    "slug": "outerwear",
+    "name": "Outerwear"
+   },
+   "collection": {
+    "slug": "drop-01",
+    "name": "Drop 01: Rewoven Heritage"
+   },
+   "artisan": {
+    "id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+    "slug": "qc-atelier",
+    "name": "Manila Rewoven Atelier",
+    "community": "Quezon City",
+    "region": "Metro Manila",
+    "craft": "Patternmaking & reconstruction",
+    "bio": "Our studio team, who take garments apart and cut each piece by hand.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/denim-terno-bolero.jpg",
+     "alt": "Reconstructed Denim Terno Bolero",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "0d51a550-8dea-5deb-ad86-5a8d9a770a55",
+     "size": "S",
+     "stock": 1,
+     "sort_order": 1
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 85,
+     "material": {
+      "id": "9dcd1fa3-c8c7-57f1-8e59-f9da32a09061",
+      "slug": "vintage-denim",
+      "name": "Vintage denim",
+      "origin": "Ukay-ukay markets",
+      "description": "Pre-loved jeans sourced from Philippine thrift markets, washed and taken apart by hand.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 15,
+     "material": {
+      "id": "814ee1d4-af24-587f-9a1c-36b70c2f01f8",
+      "slug": "pina-silk-organza",
+      "name": "Piña-silk organza",
+      "origin": "Kalibo, Aklan",
+      "description": "Sheer fabric hand-loomed from pineapple-leaf fibre blended with silk. We use offcuts from barong workshops.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 8900.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 185.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 260.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 145.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 170.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 280.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 225.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 650.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 28000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 1200.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "39fa2611-9a1f-5223-ad2b-d28b3843fdeb",
+   "slug": "patchwork-deadstock-barong-shirt",
+   "name": "Patchwork Deadstock Barong Shirt",
+   "subtitle": "Short-sleeve barong in striped deadstock cotton and piña panels",
+   "description": "A relaxed barong shirt patched from striped deadstock cotton, denim and piña panels. Mother-of-pearl buttons.",
+   "story": "Cut in small runs: panel placement shifts from shirt to shirt.",
+   "upcycled_from": "Cancelled export shirting and barong workshop offcuts",
+   "fit": "unisex",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 9,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": true,
+   "created_at": "2026-12-08T09:27:24.855799+00:00",
+   "category_id": "7daabb14-dca5-5da8-897d-d9be9dbff4f6",
+   "collection_id": "de02b471-0164-5d45-a15d-03f04f5c37df",
+   "artisan_id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+   "category": {
+    "slug": "tops",
+    "name": "Tops & Barong"
+   },
+   "collection": {
+    "slug": "drop-01",
+    "name": "Drop 01: Rewoven Heritage"
+   },
+   "artisan": {
+    "id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+    "slug": "qc-atelier",
+    "name": "Manila Rewoven Atelier",
+    "community": "Quezon City",
+    "region": "Metro Manila",
+    "craft": "Patternmaking & reconstruction",
+    "bio": "Our studio team, who take garments apart and cut each piece by hand.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/patchwork-barong-shirt.jpg",
+     "alt": "Patchwork Deadstock Barong Shirt",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "76d75204-b217-5ac4-b74d-e8fdb1e70861",
+     "size": "S",
+     "stock": 2,
+     "sort_order": 1
+    },
+    {
+     "id": "ac76a4cb-7d08-57de-a3d6-b96d27fd5e12",
+     "size": "M",
+     "stock": 3,
+     "sort_order": 2
+    },
+    {
+     "id": "39f37b47-55ce-5291-8fe5-b4597c59b66e",
+     "size": "L",
+     "stock": 2,
+     "sort_order": 3
+    },
+    {
+     "id": "0be4dd7c-83fe-5635-a45c-4665cd6e2567",
+     "size": "XL",
+     "stock": 1,
+     "sort_order": 4
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 60,
+     "material": {
+      "id": "ec6be4e9-c46e-506f-9f04-97a6ff396ef3",
+      "slug": "deadstock-cotton",
+      "name": "Deadstock striped cotton",
+      "origin": "Manila garment district",
+      "description": "Shirting cotton from cancelled export orders.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 25,
+     "material": {
+      "id": "9dcd1fa3-c8c7-57f1-8e59-f9da32a09061",
+      "slug": "vintage-denim",
+      "name": "Vintage denim",
+      "origin": "Ukay-ukay markets",
+      "description": "Pre-loved jeans sourced from Philippine thrift markets, washed and taken apart by hand.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 15,
+     "material": {
+      "id": "814ee1d4-af24-587f-9a1c-36b70c2f01f8",
+      "slug": "pina-silk-organza",
+      "name": "Piña-silk organza",
+      "origin": "Kalibo, Aklan",
+      "description": "Sheer fabric hand-loomed from pineapple-leaf fibre blended with silk. We use offcuts from barong workshops.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 5800.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 120.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 170.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 95.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 110.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 185.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 150.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 430.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 18500.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 800.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "036b51e3-9352-539b-b310-c87a59d69d3a",
+   "slug": "inabel-linen-resort-trousers",
+   "name": "Inabel & Linen Resort Trousers",
+   "subtitle": "High-waisted wide-leg trousers in handwoven Inabel and deadstock linen",
+   "description": "Breezy, high-waisted wide-leg trousers patched in terracotta Inabel stripes and natural linen. Side pockets, hidden button fly.",
+   "story": "The Inabel is bought from Paoay weavers as remnants too short for blankets.",
+   "upcycled_from": "Inabel end-of-bolt remnants and surplus linen",
+   "fit": "unisex",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 11,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": true,
+   "created_at": "2026-12-07T09:27:24.855799+00:00",
+   "category_id": "efc6ffe3-d62e-5d3f-ba65-a61f4ad9f6fc",
+   "collection_id": "a05d9a49-f399-5c9a-ae25-258e08e5a844",
+   "artisan_id": "13cd2166-d8e4-5807-9d93-252cb7f1a583",
+   "category": {
+    "slug": "bottoms",
+    "name": "Trousers & Skirts"
+   },
+   "collection": {
+    "slug": "resort-edit",
+    "name": "The Resort Edit"
+   },
+   "artisan": {
+    "id": "13cd2166-d8e4-5807-9d93-252cb7f1a583",
+    "slug": "paoay-weavers",
+    "name": "Paoay Inabel Weavers",
+    "community": "Paoay",
+    "region": "Ilocos Norte",
+    "craft": "Inabel weaving",
+    "bio": "Third-generation pedal-loom weavers who sell us end-of-bolt remnants and weave our custom stripes.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/inabel-resort-trousers.jpg",
+     "alt": "Inabel & Linen Resort Trousers",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "cf482c83-addf-547f-8182-425aa0d0c1e1",
+     "size": "XS",
+     "stock": 1,
+     "sort_order": 0
+    },
+    {
+     "id": "f1bb7f0f-92a6-5bac-a669-018656466f07",
+     "size": "S",
+     "stock": 2,
+     "sort_order": 1
+    },
+    {
+     "id": "47a1e082-adf4-5e6c-8069-9339cfb604ab",
+     "size": "M",
+     "stock": 2,
+     "sort_order": 2
+    },
+    {
+     "id": "541b2c4d-3c6b-5f9b-bdcc-76f1ff89f937",
+     "size": "L",
+     "stock": 1,
+     "sort_order": 3
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 55,
+     "material": {
+      "id": "4636016b-f25b-57cf-b1f3-82981bdd9a05",
+      "slug": "inabel",
+      "name": "Inabel",
+      "origin": "Paoay, Ilocos Norte",
+      "description": "Handwoven Ilocano cotton on pedal looms, bought as end-of-bolt remnants.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 45,
+     "material": {
+      "id": "8c0e72b1-86d3-5d4c-ae75-3a69b0a45c3a",
+      "slug": "deadstock-linen",
+      "name": "Deadstock linen",
+      "origin": "Manila garment district",
+      "description": "Surplus linen bolts from export factories that would otherwise be landfilled.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 6200.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 130.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 180.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 105.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 120.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 195.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 160.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 460.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 19500.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 850.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "9bfb9c31-ed81-5852-bfd7-59aff1aa93a2",
+   "slug": "heirloom-calado-corset-top",
+   "name": "Heirloom Calado Corset Top",
+   "subtitle": "Sculptural corset cut from vintage calado table linens",
+   "description": "An asymmetric boned corset top cut around the original calado openwork of an heirloom tablecloth. Lace-up back.",
+   "story": "Restored and re-stitched by the Lumban Calado Guild before being cut.",
+   "upcycled_from": "A 1960s calado tablecloth from a Laguna estate sale",
+   "fit": "women",
+   "is_one_of_a_kind": true,
+   "hours_to_make": 22,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": true,
+   "created_at": "2026-12-06T09:27:24.855799+00:00",
+   "category_id": "7daabb14-dca5-5da8-897d-d9be9dbff4f6",
+   "collection_id": "de02b471-0164-5d45-a15d-03f04f5c37df",
+   "artisan_id": "4562c0e3-afc2-5b42-a818-09a2a436a38d",
+   "category": {
+    "slug": "tops",
+    "name": "Tops & Barong"
+   },
+   "collection": {
+    "slug": "drop-01",
+    "name": "Drop 01: Rewoven Heritage"
+   },
+   "artisan": {
+    "id": "4562c0e3-afc2-5b42-a818-09a2a436a38d",
+    "slug": "lumban-calado-guild",
+    "name": "Lumban Calado Guild",
+    "community": "Lumban",
+    "region": "Laguna",
+    "craft": "Calado embroidery",
+    "bio": "A circle of embroiderers who restore and re-stitch the heirloom linens we rescue.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/calado-corset-top.jpg",
+     "alt": "Heirloom Calado Corset Top",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "f92f6d01-6bb5-53aa-b953-55b43b75ee1b",
+     "size": "M",
+     "stock": 1,
+     "sort_order": 2
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 80,
+     "material": {
+      "id": "62bb4ac7-0872-5fc2-9feb-d2ff8c05712e",
+      "slug": "calado",
+      "name": "Calado embroidered linen",
+      "origin": "Lumban, Laguna",
+      "description": "Heirloom table linens with hand-cut calado openwork, rescued from estate sales.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 20,
+     "material": {
+      "id": "8c0e72b1-86d3-5d4c-ae75-3a69b0a45c3a",
+      "slug": "deadstock-linen",
+      "name": "Deadstock linen",
+      "origin": "Manila garment district",
+      "description": "Surplus linen bolts from export factories that would otherwise be landfilled.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 7800.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 165.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 225.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 130.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 150.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 250.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 200.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 570.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 25000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 1050.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "2b99da51-a9df-5d6b-9e60-c3635fc2fcdb",
+   "slug": "banig-leather-weekender-tote",
+   "name": "Banig & Reclaimed Leather Weekender Tote",
+   "subtitle": "Checkerboard weekender in Samar banig and Marikina leather",
+   "description": "A structured weekender in alternating banig and reclaimed leather squares, with rolled leather handles and a cotton-lined interior.",
+   "story": "The banig is woven to size by the Basey cooperative; the leather is offcut from Marikina shoe workshops.",
+   "upcycled_from": "Marikina shoemaker leather offcuts",
+   "fit": "unisex",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 14,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": true,
+   "created_at": "2026-12-05T09:27:24.855799+00:00",
+   "category_id": "ccbb88a1-9abe-5ed6-a54e-3df3ba62c933",
+   "collection_id": "a05d9a49-f399-5c9a-ae25-258e08e5a844",
+   "artisan_id": "a68ddb39-83b7-523c-8ddf-819b7e6ee67d",
+   "category": {
+    "slug": "bags",
+    "name": "Bags"
+   },
+   "collection": {
+    "slug": "resort-edit",
+    "name": "The Resort Edit"
+   },
+   "artisan": {
+    "id": "a68ddb39-83b7-523c-8ddf-819b7e6ee67d",
+    "slug": "basey-banig",
+    "name": "Basey Banig Weavers",
+    "community": "Basey",
+    "region": "Samar",
+    "craft": "Banig weaving",
+    "bio": "Women's cooperative weaving tikog-grass banig, paid above fair-trade rates.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/banig-weekender-tote.jpg",
+     "alt": "Banig & Reclaimed Leather Weekender Tote",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "1f8509fa-7b8c-5749-90c1-cb930fbf7806",
+     "size": "One Size",
+     "stock": 3,
+     "sort_order": 5
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 50,
+     "material": {
+      "id": "1bb3d909-f0df-5fa0-912f-dac51f1c6632",
+      "slug": "banig",
+      "name": "Banig",
+      "origin": "Basey, Samar",
+      "description": "Tikog grass mats woven by hand, re-cut as panels.",
+      "is_upcycled": false
+     }
+    },
+    {
+     "share_pct": 50,
+     "material": {
+      "id": "5870d4aa-3ccc-5552-acf4-d94575eed57a",
+      "slug": "reclaimed-leather",
+      "name": "Reclaimed leather",
+      "origin": "Marikina",
+      "description": "Leather offcuts from Marikina shoemakers.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 8500.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 180.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 245.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 140.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 165.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 270.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 215.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 620.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 27000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 1150.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "567c1f33-b186-5b7c-951a-a736b11d0438",
+   "slug": "relaxed-pina-barong-tagalog",
+   "name": "Relaxed Piña Barong Tagalog",
+   "subtitle": "Unisex barong with deadstock striped bib and cuffs",
+   "description": "A relaxed-fit barong tagalog in piña-silk organza with a blue-striped deadstock cotton bib and cuffs.",
+   "story": null,
+   "upcycled_from": "Piña workshop offcuts and cancelled export shirting",
+   "fit": "unisex",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 12,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-12-04T09:27:24.855799+00:00",
+   "category_id": "7daabb14-dca5-5da8-897d-d9be9dbff4f6",
+   "collection_id": "de02b471-0164-5d45-a15d-03f04f5c37df",
+   "artisan_id": "58903e08-87f0-5393-ae42-5bd31693c885",
+   "category": {
+    "slug": "tops",
+    "name": "Tops & Barong"
+   },
+   "collection": {
+    "slug": "drop-01",
+    "name": "Drop 01: Rewoven Heritage"
+   },
+   "artisan": {
+    "id": "58903e08-87f0-5393-ae42-5bd31693c885",
+    "slug": "kalibo-pina",
+    "name": "Kalibo Piña Loomers",
+    "community": "Kalibo",
+    "region": "Aklan",
+    "craft": "Piña weaving",
+    "bio": "Piña weavers whose barong workshop offcuts become our panels and trims.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/pina-barong-tagalog.jpg",
+     "alt": "Relaxed Piña Barong Tagalog",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "9470a81a-5282-5a05-b4a8-886bd51f6fca",
+     "size": "S",
+     "stock": 1,
+     "sort_order": 1
+    },
+    {
+     "id": "de3ef6cf-be65-5c40-92d2-9c5b664371be",
+     "size": "M",
+     "stock": 2,
+     "sort_order": 2
+    },
+    {
+     "id": "7c571f61-5229-5d46-95dd-ab858f1f5e85",
+     "size": "L",
+     "stock": 2,
+     "sort_order": 3
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 70,
+     "material": {
+      "id": "814ee1d4-af24-587f-9a1c-36b70c2f01f8",
+      "slug": "pina-silk-organza",
+      "name": "Piña-silk organza",
+      "origin": "Kalibo, Aklan",
+      "description": "Sheer fabric hand-loomed from pineapple-leaf fibre blended with silk. We use offcuts from barong workshops.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 30,
+     "material": {
+      "id": "ec6be4e9-c46e-506f-9f04-97a6ff396ef3",
+      "slug": "deadstock-cotton",
+      "name": "Deadstock striped cotton",
+      "origin": "Manila garment district",
+      "description": "Shirting cotton from cancelled export orders.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 7200.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 150.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 210.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 120.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 140.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 230.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 185.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 530.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 23000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 1000.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "6f02befc-9cb4-54b0-8cd3-0ec6898cd57a",
+   "slug": "reconstructed-denim-barong-jacket",
+   "name": "Reconstructed Denim Barong Jacket",
+   "subtitle": "Barong-cut jacket with denim yoke and calado front",
+   "description": "A barong-cut overshirt jacket with a vintage denim yoke and a front panel of heirloom calado embroidery.",
+   "story": null,
+   "upcycled_from": "Vintage denim and an heirloom calado runner",
+   "fit": "unisex",
+   "is_one_of_a_kind": true,
+   "hours_to_make": 20,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-12-03T09:27:24.855799+00:00",
+   "category_id": "df66a60c-4804-5304-ae6e-a051dec2966b",
+   "collection_id": "de02b471-0164-5d45-a15d-03f04f5c37df",
+   "artisan_id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+   "category": {
+    "slug": "outerwear",
+    "name": "Outerwear"
+   },
+   "collection": {
+    "slug": "drop-01",
+    "name": "Drop 01: Rewoven Heritage"
+   },
+   "artisan": {
+    "id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+    "slug": "qc-atelier",
+    "name": "Manila Rewoven Atelier",
+    "community": "Quezon City",
+    "region": "Metro Manila",
+    "craft": "Patternmaking & reconstruction",
+    "bio": "Our studio team, who take garments apart and cut each piece by hand.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/denim-barong-jacket.jpg",
+     "alt": "Reconstructed Denim Barong Jacket",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "aeca3425-5a2b-552a-b1f3-6a35303001dc",
+     "size": "L",
+     "stock": 1,
+     "sort_order": 3
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 60,
+     "material": {
+      "id": "62bb4ac7-0872-5fc2-9feb-d2ff8c05712e",
+      "slug": "calado",
+      "name": "Calado embroidered linen",
+      "origin": "Lumban, Laguna",
+      "description": "Heirloom table linens with hand-cut calado openwork, rescued from estate sales.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 40,
+     "material": {
+      "id": "9dcd1fa3-c8c7-57f1-8e59-f9da32a09061",
+      "slug": "vintage-denim",
+      "name": "Vintage denim",
+      "origin": "Ukay-ukay markets",
+      "description": "Pre-loved jeans sourced from Philippine thrift markets, washed and taken apart by hand.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 8200.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 170.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 240.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 135.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 160.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 260.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 210.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 600.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 26000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 1100.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "1b93bcfa-85f9-5862-9a1f-8554d4fcdc35",
+   "slug": "patchwork-linen-midi-dress",
+   "name": "Patchwork Linen Midi Dress",
+   "subtitle": "Tiered sundress in indigo and natural deadstock linen",
+   "description": "A tiered midi sundress patched in indigo, chambray and natural linen, with adjustable straps and pockets.",
+   "story": null,
+   "upcycled_from": "Surplus linen bolts and denim",
+   "fit": "women",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 10,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-12-02T09:27:24.855799+00:00",
+   "category_id": "d15b605c-dd4d-5d25-9e44-acba0b457b5a",
+   "collection_id": "a05d9a49-f399-5c9a-ae25-258e08e5a844",
+   "artisan_id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+   "category": {
+    "slug": "dresses",
+    "name": "Dresses"
+   },
+   "collection": {
+    "slug": "resort-edit",
+    "name": "The Resort Edit"
+   },
+   "artisan": {
+    "id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+    "slug": "qc-atelier",
+    "name": "Manila Rewoven Atelier",
+    "community": "Quezon City",
+    "region": "Metro Manila",
+    "craft": "Patternmaking & reconstruction",
+    "bio": "Our studio team, who take garments apart and cut each piece by hand.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/patchwork-midi-dress.jpg",
+     "alt": "Patchwork Linen Midi Dress",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "1565aa5f-f802-5ecf-97b2-3b8fcbf66753",
+     "size": "XS",
+     "stock": 1,
+     "sort_order": 0
+    },
+    {
+     "id": "8c3e6b1e-e008-5e7d-acab-c7300ff502a9",
+     "size": "S",
+     "stock": 2,
+     "sort_order": 1
+    },
+    {
+     "id": "5610bd05-7dfb-5675-9501-04d3f11471d3",
+     "size": "M",
+     "stock": 2,
+     "sort_order": 2
+    },
+    {
+     "id": "bbad19f4-4206-5549-bb70-17e3d1619c6f",
+     "size": "L",
+     "stock": 1,
+     "sort_order": 3
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 80,
+     "material": {
+      "id": "8c0e72b1-86d3-5d4c-ae75-3a69b0a45c3a",
+      "slug": "deadstock-linen",
+      "name": "Deadstock linen",
+      "origin": "Manila garment district",
+      "description": "Surplus linen bolts from export factories that would otherwise be landfilled.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 20,
+     "material": {
+      "id": "9dcd1fa3-c8c7-57f1-8e59-f9da32a09061",
+      "slug": "vintage-denim",
+      "name": "Vintage denim",
+      "origin": "Ukay-ukay markets",
+      "description": "Pre-loved jeans sourced from Philippine thrift markets, washed and taken apart by hand.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 6800.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 145.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 200.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 115.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 130.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 215.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 175.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 500.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 21500.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 950.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "5995f3a2-30cf-573d-bc69-55bcdd86e450",
+   "slug": "upcycled-denim-tote",
+   "name": "Upcycled Denim Tote",
+   "subtitle": "Everyday tote in two-tone vintage denim",
+   "description": "A roomy everyday tote pieced from two contrasting washes of vintage denim, with an inner pocket.",
+   "story": null,
+   "upcycled_from": "Two pairs of vintage jeans",
+   "fit": "unisex",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 4,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-12-01T09:27:24.855799+00:00",
+   "category_id": "ccbb88a1-9abe-5ed6-a54e-3df3ba62c933",
+   "collection_id": null,
+   "artisan_id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+   "category": {
+    "slug": "bags",
+    "name": "Bags"
+   },
+   "collection": null,
+   "artisan": {
+    "id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+    "slug": "qc-atelier",
+    "name": "Manila Rewoven Atelier",
+    "community": "Quezon City",
+    "region": "Metro Manila",
+    "craft": "Patternmaking & reconstruction",
+    "bio": "Our studio team, who take garments apart and cut each piece by hand.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/upcycled-denim-tote.jpg",
+     "alt": "Upcycled Denim Tote",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "56892dbd-4098-5eec-9805-ac2a46a8653c",
+     "size": "One Size",
+     "stock": 6,
+     "sort_order": 5
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 100,
+     "material": {
+      "id": "9dcd1fa3-c8c7-57f1-8e59-f9da32a09061",
+      "slug": "vintage-denim",
+      "name": "Vintage denim",
+      "origin": "Ukay-ukay markets",
+      "description": "Pre-loved jeans sourced from Philippine thrift markets, washed and taken apart by hand.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 4200.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 90.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 125.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 70.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 80.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 135.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 110.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 310.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 13500.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 600.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "124915c9-91ce-547e-a6bc-33134faa06af",
+   "slug": "abaca-fringe-clutch",
+   "name": "Abaca Fringe Clutch",
+   "subtitle": "Hand-knotted abaca clutch with leather trim",
+   "description": "A soft envelope clutch in hand-knotted abaca with a fringed flap and reclaimed leather piping.",
+   "story": null,
+   "upcycled_from": "Marikina leather offcuts",
+   "fit": "women",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 8,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-11-30T09:27:24.855799+00:00",
+   "category_id": "bbe5ad73-7726-585f-86a1-708538e5c396",
+   "collection_id": "a05d9a49-f399-5c9a-ae25-258e08e5a844",
+   "artisan_id": "a68ddb39-83b7-523c-8ddf-819b7e6ee67d",
+   "category": {
+    "slug": "accessories",
+    "name": "Accessories"
+   },
+   "collection": {
+    "slug": "resort-edit",
+    "name": "The Resort Edit"
+   },
+   "artisan": {
+    "id": "a68ddb39-83b7-523c-8ddf-819b7e6ee67d",
+    "slug": "basey-banig",
+    "name": "Basey Banig Weavers",
+    "community": "Basey",
+    "region": "Samar",
+    "craft": "Banig weaving",
+    "bio": "Women's cooperative weaving tikog-grass banig, paid above fair-trade rates.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/abaca-fringe-clutch.svg",
+     "alt": "Abaca Fringe Clutch",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "aa8a748f-8482-50c8-b450-02108c799791",
+     "size": "One Size",
+     "stock": 4,
+     "sort_order": 5
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 80,
+     "material": {
+      "id": "e38afd0b-0b04-5e82-82eb-ee7e3b0adfa9",
+      "slug": "abaca",
+      "name": "Abaca",
+      "origin": "Bicol",
+      "description": "Manila hemp, one of the strongest natural fibres, stripped and woven by hand.",
+      "is_upcycled": false
+     }
+    },
+    {
+     "share_pct": 20,
+     "material": {
+      "id": "5870d4aa-3ccc-5552-acf4-d94575eed57a",
+      "slug": "reclaimed-leather",
+      "name": "Reclaimed leather",
+      "origin": "Marikina",
+      "description": "Leather offcuts from Marikina shoemakers.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 4500.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 95.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 130.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 75.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 90.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 145.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 115.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 330.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 14500.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 650.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "c8ad70f4-9dc8-5931-8431-4d4dfc0aef88",
+   "slug": "capiz-shell-drop-earrings",
+   "name": "Capiz Shell Drop Earrings",
+   "subtitle": "Lightweight capiz drops on brass hooks",
+   "description": "Featherlight earrings in translucent capiz shell, cut from shell-craft workshop seconds.",
+   "story": null,
+   "upcycled_from": "Shell-craft workshop seconds",
+   "fit": "women",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 2,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-11-29T09:27:24.855799+00:00",
+   "category_id": "bbe5ad73-7726-585f-86a1-708538e5c396",
+   "collection_id": null,
+   "artisan_id": "58903e08-87f0-5393-ae42-5bd31693c885",
+   "category": {
+    "slug": "accessories",
+    "name": "Accessories"
+   },
+   "collection": null,
+   "artisan": {
+    "id": "58903e08-87f0-5393-ae42-5bd31693c885",
+    "slug": "kalibo-pina",
+    "name": "Kalibo Piña Loomers",
+    "community": "Kalibo",
+    "region": "Aklan",
+    "craft": "Piña weaving",
+    "bio": "Piña weavers whose barong workshop offcuts become our panels and trims.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/capiz-shell-drop-earrings.svg",
+     "alt": "Capiz Shell Drop Earrings",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "6638b184-8644-59c1-9cbe-555e7ae6839c",
+     "size": "One Size",
+     "stock": 10,
+     "sort_order": 5
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 100,
+     "material": {
+      "id": "95f043b1-8e5c-5703-af61-5820de8ad9e9",
+      "slug": "capiz",
+      "name": "Capiz shell",
+      "origin": "Roxas, Capiz",
+      "description": "Translucent windowpane-oyster shell, from shell-craft workshop seconds.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 2400.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 50.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 70.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 40.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 50.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 80.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 65.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 180.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 8000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 350.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "a75c353a-583f-5917-80d1-ed5bc57fbc31",
+   "slug": "inabel-wrap-skirt",
+   "name": "Inabel Wrap Skirt",
+   "subtitle": "Midi wrap skirt in indigo Inabel stripes",
+   "description": "A tie-waist midi wrap skirt in handwoven indigo Inabel.",
+   "story": null,
+   "upcycled_from": "Inabel end-of-bolt remnants",
+   "fit": "women",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 7,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-11-28T09:27:24.855799+00:00",
+   "category_id": "efc6ffe3-d62e-5d3f-ba65-a61f4ad9f6fc",
+   "collection_id": "de02b471-0164-5d45-a15d-03f04f5c37df",
+   "artisan_id": "13cd2166-d8e4-5807-9d93-252cb7f1a583",
+   "category": {
+    "slug": "bottoms",
+    "name": "Trousers & Skirts"
+   },
+   "collection": {
+    "slug": "drop-01",
+    "name": "Drop 01: Rewoven Heritage"
+   },
+   "artisan": {
+    "id": "13cd2166-d8e4-5807-9d93-252cb7f1a583",
+    "slug": "paoay-weavers",
+    "name": "Paoay Inabel Weavers",
+    "community": "Paoay",
+    "region": "Ilocos Norte",
+    "craft": "Inabel weaving",
+    "bio": "Third-generation pedal-loom weavers who sell us end-of-bolt remnants and weave our custom stripes.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/inabel-wrap-skirt.svg",
+     "alt": "Inabel Wrap Skirt",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "63c3f08d-8879-59b0-8392-3d7f1fc64bea",
+     "size": "XS",
+     "stock": 1,
+     "sort_order": 0
+    },
+    {
+     "id": "87eccf1d-de1d-59e3-98aa-0022ae008e61",
+     "size": "S",
+     "stock": 2,
+     "sort_order": 1
+    },
+    {
+     "id": "7bcf04dd-d688-5c6f-8a4d-9905ae7f7086",
+     "size": "M",
+     "stock": 2,
+     "sort_order": 2
+    },
+    {
+     "id": "cc1cedde-35b8-52f4-b203-f1bc77ad04a1",
+     "size": "L",
+     "stock": 1,
+     "sort_order": 3
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 100,
+     "material": {
+      "id": "4636016b-f25b-57cf-b1f3-82981bdd9a05",
+      "slug": "inabel",
+      "name": "Inabel",
+      "origin": "Paoay, Ilocos Norte",
+      "description": "Handwoven Ilocano cotton on pedal looms, bought as end-of-bolt remnants.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 5400.0,
+     "compare_at_amount": 6200.0
+    },
+    "US": {
+     "amount": 115.0,
+     "compare_at_amount": 130.0
+    },
+    "CA": {
+     "amount": 160.0,
+     "compare_at_amount": 180.0
+    },
+    "GB": {
+     "amount": 90.0,
+     "compare_at_amount": 105.0
+    },
+    "EU": {
+     "amount": 105.0,
+     "compare_at_amount": 120.0
+    },
+    "AU": {
+     "amount": 170.0,
+     "compare_at_amount": 195.0
+    },
+    "SG": {
+     "amount": 140.0,
+     "compare_at_amount": 160.0
+    },
+    "AE": {
+     "amount": 400.0,
+     "compare_at_amount": 460.0
+    },
+    "JP": {
+     "amount": 17000.0,
+     "compare_at_amount": 19500.0
+    },
+    "HK": {
+     "amount": 750.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "37e18c28-605a-5a75-87c0-48356331879c",
+   "slug": "calado-linen-camp-shirt",
+   "name": "Calado Linen Camp Shirt",
+   "subtitle": "Camp-collar shirt with calado pocket",
+   "description": "A boxy camp-collar shirt in deadstock linen, with a chest pocket cut from a vintage calado napkin.",
+   "story": null,
+   "upcycled_from": "Surplus linen and calado napkins",
+   "fit": "men",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 8,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-11-27T09:27:24.855799+00:00",
+   "category_id": "7daabb14-dca5-5da8-897d-d9be9dbff4f6",
+   "collection_id": "a05d9a49-f399-5c9a-ae25-258e08e5a844",
+   "artisan_id": "4562c0e3-afc2-5b42-a818-09a2a436a38d",
+   "category": {
+    "slug": "tops",
+    "name": "Tops & Barong"
+   },
+   "collection": {
+    "slug": "resort-edit",
+    "name": "The Resort Edit"
+   },
+   "artisan": {
+    "id": "4562c0e3-afc2-5b42-a818-09a2a436a38d",
+    "slug": "lumban-calado-guild",
+    "name": "Lumban Calado Guild",
+    "community": "Lumban",
+    "region": "Laguna",
+    "craft": "Calado embroidery",
+    "bio": "A circle of embroiderers who restore and re-stitch the heirloom linens we rescue.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/calado-linen-camp-shirt.svg",
+     "alt": "Calado Linen Camp Shirt",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "4a0e8158-8fef-5245-894b-769c324ad560",
+     "size": "M",
+     "stock": 2,
+     "sort_order": 2
+    },
+    {
+     "id": "a484b0a6-4bf6-5968-b7c6-fe514829b7e1",
+     "size": "L",
+     "stock": 3,
+     "sort_order": 3
+    },
+    {
+     "id": "0e57b54a-4b21-564b-9361-d4b85d994ae7",
+     "size": "XL",
+     "stock": 2,
+     "sort_order": 4
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 85,
+     "material": {
+      "id": "8c0e72b1-86d3-5d4c-ae75-3a69b0a45c3a",
+      "slug": "deadstock-linen",
+      "name": "Deadstock linen",
+      "origin": "Manila garment district",
+      "description": "Surplus linen bolts from export factories that would otherwise be landfilled.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 15,
+     "material": {
+      "id": "62bb4ac7-0872-5fc2-9feb-d2ff8c05712e",
+      "slug": "calado",
+      "name": "Calado embroidered linen",
+      "origin": "Lumban, Laguna",
+      "description": "Heirloom table linens with hand-cut calado openwork, rescued from estate sales.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 5600.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 120.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 165.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 95.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 110.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 180.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 145.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 410.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 18000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 800.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "b4c2a413-c0d4-51e3-baac-f15a8953d027",
+   "slug": "pina-organza-overshirt",
+   "name": "Piña Organza Overshirt",
+   "subtitle": "Sheer layering overshirt with Inabel trims",
+   "description": "A sheer, collarless overshirt in pieced piña-silk organza, bound in Inabel stripes.",
+   "story": null,
+   "upcycled_from": "Piña workshop offcuts",
+   "fit": "unisex",
+   "is_one_of_a_kind": true,
+   "hours_to_make": 18,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-11-26T09:27:24.855799+00:00",
+   "category_id": "df66a60c-4804-5304-ae6e-a051dec2966b",
+   "collection_id": "de02b471-0164-5d45-a15d-03f04f5c37df",
+   "artisan_id": "58903e08-87f0-5393-ae42-5bd31693c885",
+   "category": {
+    "slug": "outerwear",
+    "name": "Outerwear"
+   },
+   "collection": {
+    "slug": "drop-01",
+    "name": "Drop 01: Rewoven Heritage"
+   },
+   "artisan": {
+    "id": "58903e08-87f0-5393-ae42-5bd31693c885",
+    "slug": "kalibo-pina",
+    "name": "Kalibo Piña Loomers",
+    "community": "Kalibo",
+    "region": "Aklan",
+    "craft": "Piña weaving",
+    "bio": "Piña weavers whose barong workshop offcuts become our panels and trims.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/pina-organza-overshirt.svg",
+     "alt": "Piña Organza Overshirt",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "56ab13fd-24ec-5e8b-959e-30a532db3610",
+     "size": "M",
+     "stock": 1,
+     "sort_order": 2
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 85,
+     "material": {
+      "id": "814ee1d4-af24-587f-9a1c-36b70c2f01f8",
+      "slug": "pina-silk-organza",
+      "name": "Piña-silk organza",
+      "origin": "Kalibo, Aklan",
+      "description": "Sheer fabric hand-loomed from pineapple-leaf fibre blended with silk. We use offcuts from barong workshops.",
+      "is_upcycled": true
+     }
+    },
+    {
+     "share_pct": 15,
+     "material": {
+      "id": "4636016b-f25b-57cf-b1f3-82981bdd9a05",
+      "slug": "inabel",
+      "name": "Inabel",
+      "origin": "Paoay, Ilocos Norte",
+      "description": "Handwoven Ilocano cotton on pedal looms, bought as end-of-bolt remnants.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 8800.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 185.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 255.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 145.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 170.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 280.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 225.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 640.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 28000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 1200.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "e7b1761e-9358-5099-90bd-248bc3b74363",
+   "slug": "deadstock-linen-shift-dress",
+   "name": "Deadstock Linen Shift Dress",
+   "subtitle": "Clean-lined shift in terracotta linen",
+   "description": "A sleeveless shift dress in terracotta deadstock linen with a keyhole back.",
+   "story": null,
+   "upcycled_from": "Surplus linen bolts",
+   "fit": "women",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 7,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-11-25T09:27:24.855799+00:00",
+   "category_id": "d15b605c-dd4d-5d25-9e44-acba0b457b5a",
+   "collection_id": "a05d9a49-f399-5c9a-ae25-258e08e5a844",
+   "artisan_id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+   "category": {
+    "slug": "dresses",
+    "name": "Dresses"
+   },
+   "collection": {
+    "slug": "resort-edit",
+    "name": "The Resort Edit"
+   },
+   "artisan": {
+    "id": "e6a33757-799b-50b5-8489-2d4984411fb7",
+    "slug": "qc-atelier",
+    "name": "Manila Rewoven Atelier",
+    "community": "Quezon City",
+    "region": "Metro Manila",
+    "craft": "Patternmaking & reconstruction",
+    "bio": "Our studio team, who take garments apart and cut each piece by hand.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/deadstock-linen-shift-dress.svg",
+     "alt": "Deadstock Linen Shift Dress",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "4ba0898f-85a3-56c5-a9bd-0621476408c8",
+     "size": "XS",
+     "stock": 1,
+     "sort_order": 0
+    },
+    {
+     "id": "bd718b2b-ee62-543c-9438-dbf75e3eba04",
+     "size": "S",
+     "stock": 2,
+     "sort_order": 1
+    },
+    {
+     "id": "afa06fc6-bf44-5664-bec1-ae77c26dfe06",
+     "size": "M",
+     "stock": 3,
+     "sort_order": 2
+    },
+    {
+     "id": "9d5a18c5-4369-5971-80c5-c56f0b87a223",
+     "size": "L",
+     "stock": 1,
+     "sort_order": 3
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 100,
+     "material": {
+      "id": "8c0e72b1-86d3-5d4c-ae75-3a69b0a45c3a",
+      "slug": "deadstock-linen",
+      "name": "Deadstock linen",
+      "origin": "Manila garment district",
+      "description": "Surplus linen bolts from export factories that would otherwise be landfilled.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 5900.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 125.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 170.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 100.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 115.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 190.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 150.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 430.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 19000.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 800.0,
+     "compare_at_amount": null
+    }
+   }
+  },
+  {
+   "id": "cd7be8d8-bca3-5ea0-9af4-da5a3fddeb36",
+   "slug": "banig-belt-bag",
+   "name": "Banig Belt Bag",
+   "subtitle": "Hands-free belt bag in banig and leather",
+   "description": "A compact belt bag in woven banig with a reclaimed leather strap and brass hardware.",
+   "story": null,
+   "upcycled_from": "Marikina leather offcuts",
+   "fit": "unisex",
+   "is_one_of_a_kind": false,
+   "hours_to_make": 6,
+   "care": "Hand wash cold or dry clean. Line dry in shade.",
+   "status": "active",
+   "is_featured": false,
+   "created_at": "2026-11-24T09:27:24.855799+00:00",
+   "category_id": "ccbb88a1-9abe-5ed6-a54e-3df3ba62c933",
+   "collection_id": null,
+   "artisan_id": "a68ddb39-83b7-523c-8ddf-819b7e6ee67d",
+   "category": {
+    "slug": "bags",
+    "name": "Bags"
+   },
+   "collection": null,
+   "artisan": {
+    "id": "a68ddb39-83b7-523c-8ddf-819b7e6ee67d",
+    "slug": "basey-banig",
+    "name": "Basey Banig Weavers",
+    "community": "Basey",
+    "region": "Samar",
+    "craft": "Banig weaving",
+    "bio": "Women's cooperative weaving tikog-grass banig, paid above fair-trade rates.",
+    "image": null
+   },
+   "images": [
+    {
+     "url": "/images/products/banig-belt-bag.svg",
+     "alt": "Banig Belt Bag",
+     "sort_order": 0
+    }
+   ],
+   "variants": [
+    {
+     "id": "2634c882-1c2d-5027-b66b-af4938cd2002",
+     "size": "One Size",
+     "stock": 5,
+     "sort_order": 5
+    }
+   ],
+   "materials": [
+    {
+     "share_pct": 60,
+     "material": {
+      "id": "1bb3d909-f0df-5fa0-912f-dac51f1c6632",
+      "slug": "banig",
+      "name": "Banig",
+      "origin": "Basey, Samar",
+      "description": "Tikog grass mats woven by hand, re-cut as panels.",
+      "is_upcycled": false
+     }
+    },
+    {
+     "share_pct": 40,
+     "material": {
+      "id": "5870d4aa-3ccc-5552-acf4-d94575eed57a",
+      "slug": "reclaimed-leather",
+      "name": "Reclaimed leather",
+      "origin": "Marikina",
+      "description": "Leather offcuts from Marikina shoemakers.",
+      "is_upcycled": true
+     }
+    }
+   ],
+   "prices": {
+    "PH": {
+     "amount": 4800.0,
+     "compare_at_amount": null
+    },
+    "US": {
+     "amount": 100.0,
+     "compare_at_amount": null
+    },
+    "CA": {
+     "amount": 140.0,
+     "compare_at_amount": null
+    },
+    "GB": {
+     "amount": 80.0,
+     "compare_at_amount": null
+    },
+    "EU": {
+     "amount": 95.0,
+     "compare_at_amount": null
+    },
+    "AU": {
+     "amount": 155.0,
+     "compare_at_amount": null
+    },
+    "SG": {
+     "amount": 125.0,
+     "compare_at_amount": null
+    },
+    "AE": {
+     "amount": 350.0,
+     "compare_at_amount": null
+    },
+    "JP": {
+     "amount": 15500.0,
+     "compare_at_amount": null
+    },
+    "HK": {
+     "amount": 650.0,
+     "compare_at_amount": null
+    }
+   }
+  }
+ ]
+}

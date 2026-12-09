@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Manila Rewoven palette, taken from the brand mockups */
+@theme {
+  --color-cream: #f7f3ec;
+  --color-sand: #ebe2d3;
+  --color-linen: #f2ebdf;
+  --color-rattan: #c9a27a;
+  --color-rattan-dark: #8b5e3c;
+  --color-indigo: #2f4a6d;
+  --color-terracotta: #b5562f;
+  --color-ink: #2b2620;
+  --color-muted: #7d7062;
+  --font-serif: var(--font-display), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-body), "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-ink px-6 py-3 text-sm font-medium text-cream transition hover:bg-black disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border border-ink px-6 py-3 text-sm font-medium text-ink transition hover:bg-ink hover:text-cream;
+}
+.eyebrow {
+  @apply text-xs font-medium tracking-[0.2em] text-muted uppercase;
+}
+.input {
+  @apply w-full rounded-md border border-sand bg-white px-3 py-2.5 text-sm outline-none focus:border-rattan-dark;
+}
